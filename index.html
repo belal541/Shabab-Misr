@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Shabab Misr Team">
+  <meta name="description" content="Shabab Misr is a youth initiative offering courses, training, grants, and volunteering opportunities to empower the next generation.">
+  <meta name="keywords" content="Shabab Misr, youth initiative, courses, training, grants, volunteering, Egypt">
+
+  <link rel="shortcut icon" href="data/Img/logo.jpeg" type="image/x-icon">
+  <title>Shabab Misr – شباب مصر</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="Data/Css/Style.css">
+</head>
+<body class="light-mode">
+  <header class="navbar">
+    <div class="logo-container">
+      <img src="Data/Img/logo.jpeg" alt="Shabab Misr logo" class="logo" onerror="this.src='https://via.placeholder.com/50x50?text=SM'">
+      <span class="logo-text" data-i18n="initiativeName">Shabab Misr</span>
+    </div>
+    <div class="controls">
+      <button id="themeToggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+      <button id="langToggle" aria-label="Switch language">En / Ar</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <img src="Data/Img/logo.jpeg" alt="logo" class="hero-logo" onerror="this.src='https://via.placeholder.com/120x120?text=SM'">
+        <h1 data-i18n="heroTitle">Empowering youth, building future</h1>
+        <p data-i18n="heroSub">Courses · Training · Grants · Volunteering</p>
+      </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="section">
+      <h2 data-i18n="coursesTitle">📚 Courses</h2>
+      <div class="cards-container" id="coursesContainer"></div>
+    </section>
+
+    <!-- Training Programs -->
+    <section id="training" class="section">
+      <h2 data-i18n="trainingTitle">🏋️ Training Programs</h2>
+      <div class="cards-container" id="trainingContainer"></div>
+    </section>
+
+    <!-- Grants -->
+    <section id="grants" class="section">
+      <h2 data-i18n="grantsTitle">💰 Grants</h2>
+      <div class="cards-container" id="grantsContainer"></div>
+    </section>
+
+    <!-- Volunteering -->
+    <section id="volunteering" class="section">
+      <h2 data-i18n="volunteeringTitle">🤝 Volunteering</h2>
+      <div class="cards-container" id="volunteeringContainer"></div>
+    </section>
+
+    <!-- Ads section (static cards) -->
+    <section id="ads" class="section ads-section">
+      <h2 data-i18n="adsTitle">📢 Partners & Ads</h2>
+      <div class="ads-grid">
+        <div class="ad-card"><i class="fas fa-laptop"></i> <h3>Tech camp</h3><p>Learn AI with Google</p></div>
+        <div class="ad-card"><i class="fas fa-hand-holding-heart"></i> <h3>Volunteer abroad</h3><p>Apply now</p></div>
+        <div class="ad-card"><i class="fas fa-graduation-cap"></i> <h3>Scholarship</h3><p>DAAD 2025</p></div>
+      </div>
+    </section>
+
+    <!-- Notifications panel -->
+    <section id="notifications" class="section notifications-section">
+      <h2 data-i18n="notificationsTitle">🔔 Notifications</h2>
+      <div class="notifications-list" id="notificationsList">
+        <!-- dynamic notifications appear here -->
+      </div>
+      <button id="clearNotifications" class="btn-small" data-i18n="clearBtn">Clear</button>
+    </section>
+
+    <!-- CRUD management panel -->
+    <section id="management" class="section management-section">
+      <h2 data-i18n="manageTitle">⚙️ Manage Opportunities</h2>
+      <form id="opportunityForm" class="crud-form">
+        <input type="text" id="title" placeholder="Title" required>
+        <select id="type" required>
+          <option value="Course" data-i18n="courseOpt">Course</option>
+          <option value="Training" data-i18n="trainingOpt">Training</option>
+          <option value="Grant" data-i18n="grantOpt">Grant</option>
+          <option value="Volunteering" data-i18n="volunteerOpt">Volunteering</option>
+        </select>
+        <textarea id="description" placeholder="Description" required></textarea>
+        <input type="text" id="date" placeholder="Date (e.g. May 2025)" required>
+        <select id="status" required>
+          <option value="Open" data-i18n="openOpt">Open</option>
+          <option value="Closed" data-i18n="closedOpt">Closed</option>
+          <option value="Upcoming" data-i18n="upcomingOpt">Upcoming</option>
+        </select>
+        <button type="submit" id="formSubmitBtn" data-i18n="addBtn">➕ Add</button>
+        <button type="button" id="cancelEdit" class="btn-secondary" style="display:none;" data-i18n="cancelBtn">Cancel</button>
+      </form>
+      <div class="management-list" id="managementList">
+        <!-- list of items with edit/delete -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 <span data-i18n="initiativeName">Shabab Misr</span> — شباب مصر</p>
+  </footer>
+
+  <script src="Data/Js/Master.js"></script>
+</body>
+</html>
